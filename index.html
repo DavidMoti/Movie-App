@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MovieFlix</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR  -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <h1 class="logo">MOVIEFLIX</h1>
+      <ul class="nav-links">
+        <li class="active">Home</li>
+        <li>TV Shows</li>
+        <li>Movies</li>
+        <li>New & Popular</li>
+        <li>My List</li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <div class="profile-icon">👤</div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero" id="hero">
+    <div class="hero-gradient"></div>
+
+    <!-- Filled dynamically from movie.js -->
+    <div class="hero-content" id="heroContent"></div>
+  </header>
+
+  <!-- MOVIE ROWS -->
+  <main class="main-content">
+
+    <section class="row">
+      <h2>Trending Now</h2>
+      <div class="row-posters" id="trending"></div>
+    </section>
+
+    <section class="row">
+      <h2>Top Rated</h2>
+      <div class="row-posters" id="topRated"></div>
+    </section>
+
+    <section class="row">
+      <h2>Popular Movies</h2>
+      <div class="row-posters" id="popular"></div>
+    </section>
+
+  </main>
+
+  <!-- JavaScript Logic -->
+  <script src="movie.js"></script>
+</body>
+</html>
