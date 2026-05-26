@@ -1,4 +1,4 @@
-const API_KEY = "671148f295b9e0fd763ae57fe8728a1f";
+const API_KEY =;
 // Base URLs
 const BASE_URL = "https://api.themoviedb.org/3";
 const IMG_URL = "https://image.tmdb.org/t/p/original";
